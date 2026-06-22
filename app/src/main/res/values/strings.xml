@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Deutschland 2026 Live</string>
+    <string name="wallpaper_title">Deutschland 2026</string>
+    <string name="wallpaper_desc">A different photo on every home screen.</string>
+    <string name="title">DEUTSCHLAND 2026</string>
+    <string name="subtitle">Germany live wallpaper</string>
+    <string name="set_button">Set as live wallpaper</string>
+    <string name="howto">A different image shows on each home-screen page, with a gentle live motion.\n\nTap the button above, then Set wallpaper.\n\nTo use your own photos: replace the files in app/src/main/assets/wallpapers (one image per home page, named 01, 02, 03 ...), then rebuild.\n\nIf the page does not change as you swipe, enable wallpaper scrolling in your launcher (Nova: Settings, then Desktop, then Scroll wallpaper).</string>
+</resources>

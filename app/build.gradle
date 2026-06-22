@@ -1,0 +1,36 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.vanimo.germanylivewallpaper'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId "com.vanimo.germanylivewallpaper"
+        minSdk 21
+        targetSdk 34
+        versionCode 1
+        versionName "1.0"
+    }
+
+    buildTypes {
+        debug {
+            // auto-signed with the debug keystore -> installs directly
+        }
+        release {
+            minifyEnabled false
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+
+    // keep PNG/JPG assets uncompressed-safe; nothing special needed
+}
+
+dependencies {
+    // framework-only; no external libraries
+}
